@@ -1,0 +1,11 @@
+Data_Split = str(Data[On_line+1]).split()
+            Username = Data_Split[0]
+            Unconverted = Data_Split[1]
+            temp = []
+            Converted = ""
+            for i in range(0,len(Unconverted)):
+                temp.append(Unconverted[i].replace("_", " "))
+            for i in range(0,len(temp)):
+                Converted = Converted+temp[i]
+            print(Converted)
+            Returning = (Username+" "
